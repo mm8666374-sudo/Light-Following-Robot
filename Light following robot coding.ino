@@ -64,7 +64,7 @@ void loop() {
     motor4.run(BACKWARD);
   } 
   else if ((LSensor == 1) && (MSensor == 1) && (RSensor == 1)) {
-    // STOP
+  
     motor1.setSpeed(0);
     motor1.run(RELEASE);
     motor2.setSpeed(0);
