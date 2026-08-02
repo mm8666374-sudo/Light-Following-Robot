@@ -10,7 +10,7 @@ AF_DCMotor motor3(3);
 AF_DCMotor motor4(4);
 
 void setup() {
-  // put your setup code here, to run once:
+  
   Serial.begin(9600);
   pinMode(L1, INPUT);
   pinMode(M1, INPUT);
